@@ -119,6 +119,17 @@
     - me@ysndr.de
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: mermaid-cli
+  visiblename: mermaid-cli
+  version: 12.0.0
+  origversion: null
+  status: outdated
+  summary: Generation of diagrams from text in a similar manner as markdown
+  maintainers:
+    - me@ysndr.de
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: mermaid-cli
   visiblename: mermaid-cli
