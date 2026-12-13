@@ -83,7 +83,7 @@
   "has_wiki": true,
   "has_pages": false,
   "has_discussions": false,
-  "forks_count": 401,
+  "forks_count": 400,
   "mirror_url": null,
   "archived": false,
   "disabled": false,
@@ -106,7 +106,7 @@
     "mermaid"
   ],
   "visibility": "public",
-  "forks": 401,
+  "forks": 400,
   "open_issues": 99,
   "watchers": 5226,
   "default_branch": "master",
@@ -142,6 +142,6 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "network_count": 401,
+  "network_count": 400,
   "subscribers_count": 38
 }
